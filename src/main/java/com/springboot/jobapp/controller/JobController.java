@@ -46,6 +46,6 @@ public class JobController {
     public String deleteJob(@PathVariable int postId)
     {
         service.deleteJob(postId);
-        return "Deleted";
+        return "Job Deleted";
     }
 }
